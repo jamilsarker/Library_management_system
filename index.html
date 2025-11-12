@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style .css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>📚 Library Management System</h1>
+  </header>
+
+  <!-- ===== ADD BOOK FORM ===== -->
+  <section class="form-section">
+    <h2>Add a New Book</h2>
+    <form id="book-form">
+      <input type="text" id="title" placeholder="Book Title" required />
+      <input type="text" id="author" placeholder="Author" required />
+      <input type="text" id="bookId" placeholder="Book ID" required />
+      <button type="submit">Add Book</button>
+    </form>
+  </section>
+
+  <!-- ===== SEARCH BAR ===== -->
+  <section class="search-section">
+    <input type="text" id="search" placeholder="🔍 Search books by title, author, or ID..." />
+  </section>
+
+  <!-- ===== BOOK LIST ===== -->
+  <section id="book-list" class="book-list"></section>
+
+  <!-- ===== FOOTER ===== -->
+<!-- ===== Professional Footer ===== -->
+<footer class="footer">
+  <div class="footer-content">
+    <h3>📚 Library Management System</h3>
+    <p>Manage your library efficiently — Add, search, and track books easily.</p>
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact</a>
+    </div>
+    <p class="footer-credit">
+      © 2025 <span>Hamim Sarker</span>. All Rights Reserved.
+    </p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
